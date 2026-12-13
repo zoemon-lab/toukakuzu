@@ -1,0 +1,27 @@
+{
+  "name": "トウカクズ｜等角図・キャビネット図の練習",
+  "short_name": "トウカクズ",
+  "description": "上から見たマス目をタップして立方体を積むと、等角図（30°）・キャビネット図（奥行き45°・1/2）・第三角法の三面図を同時に表示（面の色ぬり・回転も）。練習は、お題の立体を見て等角方眼の点と点を結んでかくと、足りない線・よけいな線を色で教",
+  "id": "/toukakuzu/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0d9488",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
